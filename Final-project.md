@@ -12,6 +12,7 @@ In this project, I will detail all the materials and code needed to develop the 
 •	Wire
 ***
 •	8×8 LED matrix with the MAX7219 integrated circuit.
+
 ![c6290ba90e9ded5690e3b1dac7724c3](https://user-images.githubusercontent.com/60633755/168382374-9db663f0-efd4-4589-b8f8-2af033fbb7bd.png)
 8x8 LED matrices are well known. They consist of 64 LEDs arranged in a square with 8 LEDs in each column. Controlling an 8x8 matrix means using 16 digital signals and constantly refreshing the image. That's why I will use the MAX7219 IC for this task.
 ***
