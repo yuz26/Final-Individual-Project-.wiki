@@ -29,7 +29,10 @@ The joystick connections are GND to ground, VCC to 5V, VRx to analog pin A0 on t
 
 ![b001732b9663596d858c608b3e9e9ef](https://user-images.githubusercontent.com/60633755/168385977-0c695a05-f3c5-47b9-a1ce-2fe6fe7082ca.png)
 
+***
+# How is it works?
 
+![f80c424e0ebe9867a0c81ec7d29a1e0](https://user-images.githubusercontent.com/60633755/168386482-2ffefc36-d6f8-4c03-a4b8-167bcc6188a1.png)
 
-
+We can observe that when we run the device, a new block will be randomly generated on the LCD, and we need to control our snake to keep eating this block.
 
