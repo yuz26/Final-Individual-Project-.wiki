@@ -2,7 +2,7 @@
 ***
 # Introduction of Snake game project on Arduino
 ***
-In this project, I will detail all the materials and code needed to develop a Mythical Snake game in Arduino. What I want to do is create a snake on the screen, control the joystick to make it move, and keep getting bigger by eating and refresh the LCD with the new position.
+In this project, I will detail all the materials and code needed to develop a Mythical Snake game in Arduino. What I want to do is create a snake on the screen, control the joystick to make it move, and keep getting bigger by eating and refresh the LCD with the new position.The game is based on a snake whose objective is to eat food that is randomly generated on the screen. As it feeds, the length will increase, making it more and more complicated.
 ***
 # Necessary materials
 •	Arduino board
